@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sunset Notes by Patsy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#fff7f2;
+color:#333;
+}
+
+header{
+background:linear-gradient(135deg,#ff5ea8,#ff914d);
+padding:30px;
+text-align:center;
+color:white;
+position:sticky;
+top:0;
+z-index:100;
+box-shadow:0 4px 10px rgba(0,0,0,.15);
+}
+
+.logo{
+font-size:2.5rem;
+font-weight:700;
+}
+
+.slogan{
+font-size:1rem;
+opacity:.9;
+}
+
+nav{
+margin-top:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 12px;
+font-weight:600;
+}
+
+.hero{
+padding:80px 20px;
+text-align:center;
+background:linear-gradient(to bottom,#ffd3b8,#fff7f2);
+position:relative;
+overflow:hidden;
+}
+
+.hero h1{
+font-size:3rem;
+color:#ff5ea8;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+margin-top:15px;
+font-size:1.1rem;
+}
+
+.sticker{
+position:absolute;
+font-size:2rem;
+animation:float 5s ease-in-out infinite;
+}
+
+.s1{top:20px;left:10%;}
+.s2{top:60px;right:15%;}
+.s3{bottom:20px;left:20%;}
+
+@keyframes float{
+50%{transform:translateY(-10px);}
+}
+
+.section{
+padding:60px 10%;
+}
+
+.section h2{
+color:#ff5ea8;
+margin-bottom:25px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.news{
+background:#fff0e6;
+}
+
+.comments textarea{
+width:100%;
+height:120px;
+padding:15px;
+border-radius:15px;
+border:none;
+margin-bottom:15px;
+}
+
+button{
+background:#ff5ea8;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:12px;
+cursor:pointer;
+font-weight:600;
+}
+
+footer{
+background:#ff914d;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+}
+
+.gallery div{
+height:180px;
+border-radius:20px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:3rem;
+background:linear-gradient(135deg,#ffb6d5,#ffd0a6);
+}
+
+.badge{
+display:inline-block;
+padding:8px 15px;
+background:#ffe1ef;
+color:#ff5ea8;
+border-radius:999px;
+margin-bottom:15px;
+font-weight:600;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">☀️ Sunset Notes</div>
+<div class="slogan">Vida universitaria, experiencias y pensamientos de Patsy</div>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#sobre">Sobre mí</a>
+<a href="#reciente">Lo más reciente</a>
+<a href="#anuncios">Anuncios</a>
+<a href="#comentarios">Comentarios</a>
+</nav>
+</header>
+
+<section class="hero" id="inicio">
+<div class="sticker s1">🌸</div>
+<div class="sticker s2">✨</div>
+<div class="sticker s3">📚</div>
+
+<h1>Bienvenid@ a Sunset Notes</h1>
+
+<p>
+Un espacio donde comparto mi vida diaria, experiencias universitarias,
+sentimientos, reflexiones y datos interesantes que encuentro en el camino.
+</p>
+</section>
+
+<section class="section" id="sobre">
+<span class="badge">Sobre mí</span>
+<h2>Hola, soy Patsy 👋</h2>
+
+<p>
+Vivo la caótica vida universitaria y este vlog es mi rincón para compartir
+momentos reales, aprendizajes, experiencias y pensamientos que surgen entre
+clases, proyectos, metas y aventuras cotidianas.
+</p>
+
+<br>
+
+<p>
+¿Quieres saber más? Quédate para descubrirlo.
+</p>
+</section>
+
+<section class="section news" id="reciente">
+<h2>🔥 Lo Más Reciente</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>📖 Sobrevivir a la semana de exámenes</h3>
+<p>
+Organización, café y muchas ganas de no rendirse.
+</p>
+</div>
+
+<div class="card">
+<h3>💭 Pensamiento del día</h3>
+<p>
+No todo tiene que estar resuelto hoy para seguir avanzando.
+</p>
+</div>
+
+<div class="card">
+<h3>🌎 Dato interesante</h3>
+<p>
+Tu cerebro consume aproximadamente el 20% de la energía de tu cuerpo.
+</p>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="anuncios">
+<h2>📢 Anuncios</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Nuevo vlog próximamente</h3>
+<p>
+Experiencias reales de la vida universitaria.
+</p>
+</div>
+
+<div class="card">
+<h3>Encuesta</h3>
+<p>
+¿Qué tema te gustaría ver primero?
+</p>
+</div>
+
+<div class="card">
+<h3>Próximas notas</h3>
+<p>
+Rutinas, productividad y experiencias personales.
+</p>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<h2>📸 Galería</h2>
+
+<div class="gallery">
+<div>☀️</div>
+<div>📚</div>
+<div>🌸</div>
+<div>✨</div>
+</div>
+</section>
+
+<section class="section comments" id="comentarios">
+<h2>💬 Comentarios</h2>
+
+<textarea placeholder="Escribe tu comentario aquí..."></textarea>
+
+<br>
+
+<button onclick="alert('Gracias por visitar Sunset Notes 💖')">
+Enviar comentario
+</button>
+</section>
+
+<footer>
+✨ Sunset Notes by Patsy • Vlog de experiencias, estudios y vida diaria ✨
+</footer>
+
+</body>
+</html>
